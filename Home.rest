@@ -1,0 +1,14 @@
+Welcome to the uptime wiki!
+===========================
+
+The granularity is not enforced, nor necessarily agreed upon. Correct bases (vectors or otherwise) should suffice for the establishment of a closure, bound set, or similar utilities. 
+
+Maintaining semantic types gets prioritized only for versioning, otherwise a proper lexer can be linked to provide you with the comforts of state management. 
+
+``flex --stdinint`` is your best friend if pipe-sock-file-descriptors get confusing. 
+
+Please feel free to file before logging wherever your workflow allows. Scopes of high-maintenance are not guaranteed an unambiguous grammar.
+
+Normalize your floating points (vectors or otherwise) and stuff should work fine.
+
+ 
